@@ -1,0 +1,44 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+
+# Spring Boot properties & secrets
+**/application.properties
+**/application.yml
+**/application-*.yml
+**/application-*.properties
+
+# Maven target folder
+**/target/
+
+# Gradle build folders
+**/.gradle/
+**/build/
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+**/out/
+
+# Eclipse
+**/.classpath
+**/.project
+**/.settings/
+
+# VS Code
+**/.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+**/*.log
+
+# Backup files
+*~
+*.swp

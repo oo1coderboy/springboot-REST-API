@@ -1,0 +1,27 @@
+package com.zlUniversity.dto;
+
+import com.zlUniversity.entity.UserRole;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+import java.util.Set;
+
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
+public class UserDto {
+
+    private Long id;
+    private String username;
+    private String password;
+    private String firstName;
+    private String lastName;
+    private String email;
+    private String phone;
+    private String profile;
+    private Boolean enable=true;
+    private Set<UserRole> userRoles;
+}
